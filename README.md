@@ -41,9 +41,9 @@ Merged contributions to:
 
 ## Stack
 
-**Core:** TypeScript · React · Next.js · Node.js · PHP/Laravel · PostgreSQL · Supabase
-**AI:** Claude API · MCP servers · agent design · prompt injection testing · evals
-**Infra:** Docker · Kubernetes · GitHub Actions · AWS · Linux · Redis
+- **Core:** TypeScript · React · Next.js · Node.js · PHP/Laravel · PostgreSQL · Supabase
+- **AI:** Claude API · MCP servers · agent design · prompt injection testing · evals
+- **Infra:** Docker · Kubernetes · GitHub Actions · AWS · Linux · Redis
 
 ## Contact
 
